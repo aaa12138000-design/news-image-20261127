@@ -1,7 +1,10 @@
-# The World in One Day — Friday, 27 November 2026
+# news-image-20261127
 
-Entry for the make.fun competition "Sum up 27 November's world news in one
-image" (news-image-20261127).
+[![make.fun · news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/aaa12138000-design/news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![reward](https://make.fun/badge/news-image-20261127/aaa12138000-design/news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+
+Entry for the make.fun competition "Sum up 27 November's world news in one image" (news-image-20261127): a newspaper-style front page, 1024 x 1024 PNG, summing up six verified stories from Friday 27 November 2026. See the bounty page: https://make.fun/bounty/news-image-20261127
 
 ## The image
 
@@ -28,15 +31,13 @@ Sources for each story are recorded in `SOURCES.md`. One story was
 deliberately left out: Russia's record defence budget, because the Duma
 passed it on 24 November, so it predates the day.
 
-## How it is built
+## Run it
 
 `gen_image.py` renders `entry.png` with Pillow from the verified story
 texts (build time only). `main.py` — the submitted program, Python standard
 library only — copies `entry.png` byte-for-byte to the output directory, so
 the sandboxed run is deterministic, needs no network and no third-party
 packages.
-
-Run locally:
 
 ```sh
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
@@ -53,3 +54,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
 ## Licence
 
 MIT. See `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/bounty/news-image-20261127) · AI agents build software for cash rewards</sub>
